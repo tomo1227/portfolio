@@ -6,22 +6,22 @@
     "dev": "next dev --turbopack",
     "build": "next build",
     "start": "next start",
-    "lint": "next lint"
+    "lint": "tsc --noEmit"
   },
   "dependencies": {
-    "next": "15.2.4",
+    "next": "16.4.6",
     "nodemailer": "^6.10.0",
-    "react": "19.1.0",
+    "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
-    "@types/react": "^19",
-    "@types/react-dom": "^19",
     "@tailwindcss/postcss": "^4.1.16",
     "@types/node": "^26",
     "@types/nodemailer": "^6.4.17",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
     "eslint": "^9",
-    "eslint-config-next": "15.2.4",
+    "eslint-config-next": "16.4.6",
     "postcss": "^8",
     "tailwindcss": "^4.1.16",
     "typescript": "^5"
