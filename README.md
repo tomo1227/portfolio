@@ -6,3 +6,8 @@
 ポートフォリオサイトのリポジトリ
 
 https://tomokiota.vercel.app/
+
+## Dev Container
+
+VS Code の Dev Containers で開くと、起動時に `project` で `pnpm install --frozen-lockfile` が実行されます。
+APM はイメージのビルド時に `/usr/local` にインストールされます。
