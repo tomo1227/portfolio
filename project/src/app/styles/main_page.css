@@ -1,4 +1,4 @@
-body:has(> .portfolio-home) {
+body:has(.portfolio-home) {
   display: block;
   width: 100%;
   background-color: #a6b3bc;
