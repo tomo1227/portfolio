@@ -8,6 +8,8 @@ type BlogCardProps = {
   ogp: string;
   title: string;
   description: string;
+  displayUrl?: string;
+  unoptimized?: boolean;
 };
 export const BlogCard = ({
   url,
@@ -17,6 +19,8 @@ export const BlogCard = ({
   favicon,
   title,
   description,
+  displayUrl,
+  unoptimized,
 }: BlogCardProps) => {
   return (
     <div id="html-part" className="link-card-wrapper">
@@ -29,6 +33,7 @@ export const BlogCard = ({
               alt="link-card-image"
               width={width}
               height={height}
+              unoptimized={unoptimized}
             />
           </div>
           <div className="link-card-text" id="grid-content-2">
@@ -43,8 +48,9 @@ export const BlogCard = ({
                 alt="favicon-image"
                 width="100"
                 height="100"
+                unoptimized={unoptimized}
               />
-              <p>{url}</p>
+              <p>{displayUrl ?? url}</p>
               <svg
                 xmlns="http://www.w3.org/2000/svg"
                 viewBox="0 0 512 512"

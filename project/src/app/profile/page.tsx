@@ -1,10 +1,19 @@
+import type { Metadata } from "next";
 import Image from "next/image";
+import { ScrollMotion } from "../components/scrollMotion";
+import { SiteNavigation } from "../components/siteNavigation";
+
+export const metadata: Metadata = {
+  title: "プロフィール",
+};
 
 export default function Page() {
   return (
     <div>
-      <div className="profile-wrapper">
-        <h1 id="profile-title">Profile</h1>
+      <div className="profile-wrapper site-page">
+        <SiteNavigation />
+        <ScrollMotion />
+        <h1 id="profile-title">プロフィール</h1>
         <div className="profile-contents">
           <div className="profile-icon">
             <Image

@@ -14,7 +14,10 @@ const geistMono = localFont({
 });
 
 export const metadata: Metadata = {
-  title: "Tomoki Ota's Portfolio",
+  title: {
+    default: "トップページ | Tomoki Ota",
+    template: "%s | Tomoki Ota",
+  },
   description: "Tomoki Otaのポートフォリオサイトです。",
   twitter: {
     card: "summary_large_image",

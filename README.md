@@ -7,6 +7,8 @@
 
 https://tomokiota.vercel.app/
 
+トップページのアニメーションは CSS で実装しています。端末で「視差効果を減らす」など、動きを抑える設定を有効にしている場合は、写真や文章を静止した状態で表示します。
+
 ## Dev Container
 
 VS Code の Dev Containers で開くと、起動時に `project` で `pnpm install --frozen-lockfile` が実行されます。

@@ -1,5 +1,7 @@
 "use client";
 import { useState } from "react";
+import { ScrollMotion } from "../components/scrollMotion";
+import { SiteNavigation } from "../components/siteNavigation";
 
 export default function Page() {
   const [isSubmitted, setIsSubmitted] = useState(false);
@@ -35,17 +37,19 @@ export default function Page() {
     }
   }
   return (
-    <div className="contact-wrapper">
-      <h1 id="contact-title">Contact</h1>
+    <div className="contact-wrapper site-page">
+      <SiteNavigation />
+      <ScrollMotion />
+      <h1 id="contact-title">お問い合わせ</h1>
       <div className="contact-contents">
-        <h1 className="text-xl text-black font-bold mb-4">
+        <h2 className="text-xl text-black font-bold mb-4">
           お問い合わせフォーム
-        </h1>
+        </h2>
         {/* <form className="w-4/5" action={handleSubmit}> */}
         <form className="w-4/5" onSubmit={handleSubmit}>
           <div className="mb-4">
             <label
-              htmlFor="name"
+              htmlFor="contact-name"
               className="block text-sm font-medium text-black"
             >
               お名前
@@ -60,7 +64,7 @@ export default function Page() {
           </div>
           <div className="mb-4">
             <label
-              htmlFor="email"
+              htmlFor="contact-email"
               className="block text-sm font-medium text-black"
             >
               メールアドレス
@@ -75,7 +79,7 @@ export default function Page() {
           </div>
           <div className="mb-4">
             <label
-              htmlFor="content"
+              htmlFor="contact-message"
               className="block text-sm font-medium text-black"
             >
               お問い合わせ内容

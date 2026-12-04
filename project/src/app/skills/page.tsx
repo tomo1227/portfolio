@@ -1,10 +1,19 @@
+import type { Metadata } from "next";
 import Image from "next/image";
+import { ScrollMotion } from "@/app/components/scrollMotion";
+import { SiteNavigation } from "@/app/components/siteNavigation";
+
+export const metadata: Metadata = {
+  title: "スキル",
+};
 
 export default function Page() {
   return (
     <div>
-      <div className="skills-wrapper">
-        <h1 id="skills-title">Skill</h1>
+      <div className="skills-wrapper site-page">
+        <SiteNavigation />
+        <ScrollMotion />
+        <h1 id="skills-title">スキル</h1>
         <div className="skills-contents">
           <div id="skills-container">
             <div className="bar">
